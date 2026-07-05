@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>WELCOME TO TEKNISI HEBAT</title>
+  </head>
+  <body id="home">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">Teknisi Hebat</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#about">Tentang Kami</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#layanan">Layanan Kami</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link active dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Teknisi </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                <li><a class="dropdown-item" href="teknisi/loginteknisi.php">Login</a></li>
+                <li><a class="dropdown-item" href="teknisi/registrasiteknisi.php">Registrasi</a></li>
+              </ul>
+            </li>
+          </ul>
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item dropdown">
+              <a class="nav-link active dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Login </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                <li><a class="dropdown-item" href="pelanggan/loginpelanggan.php">Login</a></li>
+                <li><a class="dropdown-item" href="pelanggan/registrasipelanggan.php">Registrasi</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Akhir Navbar -->
+
+    <!-- hero -->
+    <section class="jumbotron text-center" role="banner" aria-label="Hero">
+      <div class="hero-overlay"></div>
+      <div class="container h-100 d-flex flex-column justify-content-center align-items-center text-center text-white">
+        <h1 class="display-4">Teknisi Hebat</h1>
+        <p class="lead mb-4">Siap membantu solusi cepat, profesional, dan bergaransi untuk perabotan rumah Anda.</p>
+        <div class="d-flex gap-2">
+          <a class="btn btn-primary btn-lg hero-cta" href="pelanggan/order.php">Order Sekarang</a>
+          <a class="btn btn-outline-light btn-lg" href="pelanggan/loginpelanggan.php">Masuk / Registrasi</a>
+          <!-- WhatsApp button: replace PHONE_NUMBER with your full phone in international format (no plus, e.g. 628123...) -->
+          <a id="whatsappBtn" class="btn btn-success btn-lg" href="https://wa.me/PHONE_NUMBER" target="_blank" rel="noopener">Hubungi Teknisi (WhatsApp)</a>
+        </div>
+        <div class="hero-features d-flex gap-3 mt-4">
+          <span class="badge bg-light text-dark">Cepat</span>
+          <span class="badge bg-light text-dark">Terpercaya</span>
+          <span class="badge bg-light text-dark">Garansi Pekerjaan</span>
+        </div>
+      </div>
+    </section>
+    <!-- akhir hero -->
+
+    <!-- about -->
+    <section class="about content" id="about">
+      <!-- Floating particles background -->
+      <div class="about-particles" aria-hidden="true">
+        <span class="particle p1">🔧</span>
+        <span class="particle p2">⚡</span>
+        <span class="particle p3">🔩</span>
+        <span class="particle p4">🛠️</span>
+        <span class="particle p5">⚙️</span>
+        <span class="particle p6">💡</span>
+      </div>
+
+      <div class="container">
+        <!-- Typewriter headline -->
+        <div class="row text-center mb-4">
+          <div class="col">
+            <h2 class="about-headline reveal-el" id="aboutTitle">
+              <span class="about-headline-accent">Tentang</span> Kami
+            </h2>
+            <p class="about-subtitle reveal-el" style="animation-delay:.15s">Kenapa ribuan pelanggan mempercayakan perbaikan mereka kepada kami?</p>
+          </div>
+        </div>
+
+        <div class="row justify-content-center fs-5 text-center">
+          <div class="col-lg-9">
+
+            <!-- Opening copy -->
+            <p class="reveal-el" style="animation-delay:.2s">
+              Pernah bingung cari teknisi yang bisa dipercaya? <strong>Kami juga pernah.</strong> Itulah kenapa kami membangun
+              <strong class="text-primary">Teknisi Hebat</strong> — bukan sekadar platform, tapi <em>jaminan</em> bahwa setiap kerusakan punya jalan keluarnya.
+              Dari AC yang mogok di tengah malam sampai kulkas yang tiba-tiba banjir, kami hadir dengan teknisi yang
+              <em>nggak cuma bisa, tapi benar-benar paham</em>.
+            </p>
+
+            <!-- Stats counters -->
+            <div class="about-stats row g-3 my-4 reveal-el" style="animation-delay:.35s" id="aboutStats">
+              <div class="col-6 col-md-3">
+                <div class="stat-card">
+                  <span class="stat-icon">🛠️</span>
+                  <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
+                  <span class="stat-label">Perbaikan Berhasil</span>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="stat-card">
+                  <span class="stat-icon">⭐</span>
+                  <span class="stat-number" data-target="4.8" data-decimal="true">0</span>
+                  <span class="stat-label">Rating Rata-rata</span>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="stat-card">
+                  <span class="stat-icon">👨‍🔧</span>
+                  <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+                  <span class="stat-label">Teknisi Aktif</span>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="stat-card">
+                  <span class="stat-icon">⚡</span>
+                  <span class="stat-prefix">&lt;</span><span class="stat-number" data-target="30">0</span>
+                  <span class="stat-label">Menit Respon</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Main animated card with gradient glow border -->
+            <div class="about-glow-card reveal-el" style="animation-delay:.5s">
+              <div class="about-glow-card-inner p-4 p-md-5 rounded-4">
+                <p class="mb-3 fs-5">
+                  Di balik layar, kami <strong>mencocokkan teknisi terbaik</strong> dengan kebutuhan spesifik Anda.
+                  Bukan asal kirim orang — tapi <em>orang yang tepat, di waktu yang tepat</em>.
+                  Setiap order ditangani seperti proyek penting: diagnosa dulu, baru tangan bergerak.
+                </p>
+
+                <div class="mt-4">
+                  <ul class="about-checklist text-start mb-0">
+                    <li class="reveal-el" style="animation-delay:.6s">
+                      <span class="check-icon">✅</span> Proses order yang mudah — cukup 3 langkah, teknisi datang
+                    </li>
+                    <li class="reveal-el" style="animation-delay:.7s">
+                      <span class="check-icon">✅</span> Teknisi terverifikasi dengan kompetensi sesuai bidang
+                    </li>
+                    <li class="reveal-el" style="animation-delay:.8s">
+                      <span class="check-icon">✅</span> Transparansi harga — tidak ada biaya tersembunyi
+                    </li>
+                    <li class="reveal-el" style="animation-delay:.9s">
+                      <span class="check-icon">✅</span> Garansi pekerjaan untuk ketenangan pikiran Anda
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Closing CTA -->
+            <p class="mt-4 mb-0 reveal-el" style="animation-delay:1s">
+              Jadi kapan pun ada yang rusak, <strong>Anda tinggal santai</strong> — biar kami yang urus.
+              Cukup pilih layanan, dan teknisi terbaik kami langsung bergerak. 🚀
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+        <path
+          fill="#9abdf5"
+          fill-opacity="1"
+          d="M0,0L40,42.7C80,85,160,171,240,186.7C320,203,400,149,480,112C560,75,640,53,720,64C800,75,880,117,960,117.3C1040,117,1120,75,1200,58.7C1280,43,1360,53,1400,58.7L1440,64L1440,320L1400,320C1360,320,1280,320,1200,320C1120,320,1040,320,960,320C880,320,800,320,720,320C640,320,560,320,480,320C400,320,320,320,240,320C160,320,80,320,40,320L0,320Z"
+        ></path>
+      </svg>
+    </section>
+    <!-- akhir about -->
+
+    <!-- layanan -->
+    <section class="layanan" id="layanan">
+      <div class="container">
+        <div class="row text-center mb-3">
+          <div class="col">
+            <h2>Layanan Kami</h2>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-3 mb-3">
+            <div class="card">
+              <img src="img/rulli1.jpeg" class="card-img-top" alt="Teknisi Listrik" />
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="card">
+              <img src="img/teknisilistrik.jpg" class="card-img-top" alt="Teknisi Listrik" />
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="card">
+              <img src="img/rulli2.jpeg" class="card-img-top" alt="Teknisi Mobil" />
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="card">
+              <img src="img/teknisiruli.png" class="card-img-top" alt="Teknisi" />
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="card">
+              <img src="img/teknisimobil.jpg" class="card-img-top" alt="Teknisi Mobil" />
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="card">
+              <img src="img/rulli3.jpeg" class="card-img-top" alt="Teknisi" />
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="card">
+              <img src="img/rulli4.jpeg" class="card-img-top" alt="Teknisi" />
+            </div>
+          </div>
+        
+          <div class="col-md-3 mb-3">
+            <div class="card">
+              <img src="img/teknisiac.png" class="card-img-top" alt="Teknisi AC" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- akhir layanan -->
+
+    <!-- footer -->
+    <footer class="text-white">
+      <div class="container">
+        <div class="row p-3 text-center">
+          <p>Teknisi Hebat</p>
+        </div>
+      </div>
+    </footer>
+    <!-- akhir footer -->
+
+    <!-- Option 1: Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <script>
+    /* ── Scroll Reveal ── */
+    (function(){
+      const revealEls = document.querySelectorAll('.reveal-el');
+      if (!revealEls.length) return;
+      const io = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){ e.target.classList.add('revealed'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.15 });
+      revealEls.forEach(function(el){ io.observe(el); });
+    })();
+
+    /* ── Animated Counters ── */
+    (function(){
+      var started = false;
+      var statsEl = document.getElementById('aboutStats');
+      if (!statsEl) return;
+      function animateCounters(){
+        if (started) return;
+        started = true;
+        document.querySelectorAll('.stat-number').forEach(function(el){
+          var target = parseFloat(el.getAttribute('data-target'));
+          var isDecimal = el.getAttribute('data-decimal') === 'true';
+          var duration = 1800;
+          var start = 0;
+          var startTime = null;
+          function step(ts){
+            if (!startTime) startTime = ts;
+            var progress = Math.min((ts - startTime) / duration, 1);
+            var eased = 1 - Math.pow(1 - progress, 3); // easeOutCubic
+            var current = start + (target - start) * eased;
+            el.textContent = isDecimal ? current.toFixed(1) : Math.floor(current);
+            if (progress < 1) requestAnimationFrame(step);
+          }
+          requestAnimationFrame(step);
+        });
+      }
+      var io2 = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){ if(e.isIntersecting){ animateCounters(); io2.unobserve(e.target); } });
+      }, { threshold: 0.3 });
+      io2.observe(statsEl);
+    })();
+    </script>
+  </body>
+</html>
